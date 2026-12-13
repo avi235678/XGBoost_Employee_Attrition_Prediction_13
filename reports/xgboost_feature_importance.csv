@@ -1,0 +1,45 @@
+Feature,Importance
+JobLevel,0.06899456
+OverTime_Yes,0.052351456
+YearsAtCompany,0.05104212
+TotalWorkingYears,0.048994776
+YearsWithCurrManager,0.042629533
+StockOptionLevel,0.041792072
+JobRole_Sales Executive,0.038044415
+Department_Research & Development,0.034644693
+JobRole_Sales Representative,0.034346864
+Age,0.031610787
+EnvironmentSatisfaction,0.031068483
+NumCompaniesWorked,0.029236402
+JobRole_Manufacturing Director,0.027574277
+WorkLifeBalance,0.026867332
+JobSatisfaction,0.024873415
+MonthlyIncome,0.024810651
+BusinessTravel_Travel_Frequently,0.0246293
+JobRole_Laboratory Technician,0.023289563
+YearsInCurrentRole,0.022480967
+JobRole_Research Scientist,0.021693217
+DailyRate,0.02166319
+DistanceFromHome,0.019961178
+JobInvolvement,0.01896849
+YearsSinceLastPromotion,0.018744484
+MaritalStatus_Single,0.018601734
+PercentSalaryHike,0.018351324
+Department_Sales,0.017678726
+JobRole_Research Director,0.01716244
+BusinessTravel_Travel_Rarely,0.01672136
+Education,0.016131805
+HourlyRate,0.015681833
+EducationField_Medical,0.015320645
+RelationshipSatisfaction,0.015292897
+MonthlyRate,0.015203772
+MaritalStatus_Married,0.013151711
+TrainingTimesLastYear,0.013132457
+Gender_Male,0.0127495825
+EducationField_Other,0.007477213
+EducationField_Technical Degree,0.007030219
+PerformanceRating,0.0
+EducationField_Life Sciences,0.0
+JobRole_Manager,0.0
+EducationField_Marketing,0.0
+JobRole_Human Resources,0.0
